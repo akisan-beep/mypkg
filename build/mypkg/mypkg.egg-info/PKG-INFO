@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: mypkg
+Version: 0.0.0
+Summary:  Package for practice
+Maintainer: Akito Hanawa
+Maintainer-email: 25c1080qw@chibatech.ac.jp
+License: BSD-3-Clause
+Provides-Extra: test
